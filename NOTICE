@@ -1,0 +1,17 @@
+gravitee-cli (klinux fork)
+Copyright the original authors of graviteeio-cli.
+
+This product is a fork of the Gravitee.io CLI (graviteeio-cli), developed by
+the Gravitee.io project and licensed under the Apache License, Version 2.0.
+
+  Original project: https://github.com/gravitee-io/graviteeio-cli
+  License:          Apache-2.0 (see LICENSE.txt)
+
+Modifications in this fork (maintained by klinux), per Apache-2.0 §4(b):
+  - Accept a Resource `configuration` object in the gio_apim definition schema
+    (the upstream schema required a string).
+  - Fix a pathlib resolution issue.
+  - Add an option to skip TLS verification when connecting to the
+    Management API.
+
+This fork is consumed by the gocdnext gravitee plugin.
